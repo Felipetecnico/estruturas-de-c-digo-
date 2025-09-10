@@ -1,0 +1,18 @@
+<html lang="br"> 
+    <body>
+        <script>
+            function quadrado(b, h){
+                area = b * h
+                console.log("A area é = " + area)
+                
+    
+            }
+             
+            base = Number(prompt("Digite a base"))
+            altura = Number(prompt("Digite a altura"))
+        
+            quadrado(base,altura)
+        
+        </script>
+    </body>
+</html>
